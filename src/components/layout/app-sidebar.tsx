@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { LayoutDashboard, Truck, Factory, ClipboardList, ShieldAlert, Users, FileText, MapPin, Plug, Settings, Bell } from 'lucide-react';
+import { LayoutDashboard, Truck, Factory, ClipboardList, ShieldAlert, Users, FileText, MapPin, Plug, Settings, Bell, Scale } from 'lucide-react';
 import {
   Sidebar,
   SidebarHeader,
@@ -27,6 +27,7 @@ const navItems = [
   { href: '/dashboard/tracking', icon: MapPin, label: 'Tracking' },
   { href: '/dashboard/alerts', icon: Bell, label: 'Alerts' },
   { href: '/dashboard/integrations', icon: Plug, label: 'Integrations' },
+  { href: '/dashboard/legal', icon: Scale, label: 'Legal Checker' },
 ];
 
 const bottomNavItems = [
