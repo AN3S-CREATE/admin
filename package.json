@@ -9,7 +9,10 @@
     "build": "NODE_ENV=production next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "firebase:emulators": "npx firebase-tools@latest emulators:start --only auth,firestore",
+    "firebase:deploy-rules": "npx firebase-tools@latest deploy --only firestore:rules",
+    "vercel:deploy": "npx vercel@latest"
   },
   "dependencies": {
     "@genkit-ai/google-genai": "^1.20.0",

@@ -1,6 +1,7 @@
 'use client';
 
 import { firebaseConfig } from '@/firebase/config';
+import { connectFirebaseEmulators } from '@/firebase/emulators';
 import { initializeApp, getApps, getApp, FirebaseApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore'
@@ -24,6 +25,8 @@ export function initializeFirebase() {
       }
       firebaseApp = initializeApp(firebaseConfig);
     }
+
+    connectFirebaseEmulators(firebaseApp);
 
     return getSdks(firebaseApp);
   }
